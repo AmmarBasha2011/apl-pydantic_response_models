@@ -1,0 +1,20 @@
+{
+  "name": "pydantic_response_models",
+  "package": "pydantic-response-models",
+  "version": "1.0.0",
+  "title": "مكتبة pydantic_response_models للغة APL",
+  "description": "مكتبة pydantic_response_models للغة APL. كلمات عربية للغة APL تلف حزمة pydantic_response_models.",
+  "entry": "pydantic_response_models_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pydantic-response-models"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pydantic_response_models"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pydantic_response_models"
+}
